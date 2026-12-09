@@ -51,6 +51,9 @@ Sources/
 └── UI/          # StatusMenuBuilder (Builder) & MenuBarController
 ```
 
+## Future plan(s)
+ - add keystroke intensity detection with accelerometer and scale haptic feedback based on it.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
