@@ -1,0 +1,22 @@
+# Built app bundles & generated icon artifacts
+*.app/
+*.icns
+*.iconset/
+*.dSYM/
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcuserdata/
+
+# Python
+*.py
+__pycache__/
+*.py[cod]
+
+# macOS & editors
+.DS_Store
+._*
+*.swp
+.vscode/
+.idea/
